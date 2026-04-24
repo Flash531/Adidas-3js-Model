@@ -1,22 +1,24 @@
-3D Product Showcase — Three.js Experience
+
 
 <img src="./preview.png" alt="Project Preview" width="800" />
 
-A high-quality 3D product visualization experience built with Three.js, showcasing animated apparel models in a cinematic environment.
+# 3D Product Showcase — Three.js Experience
 
-This project focuses on real-time rendering, lighting, camera motion, and immersive product presentation, inspired by modern e-commerce brand experiences.
+A high-quality **3D product visualization experience built with Three.js**, showcasing animated apparel models in a cinematic environment.
 
-⸻
+This project focuses on **real-time rendering, lighting, camera motion, and immersive product presentation**, inspired by modern e-commerce brand experiences.
 
-🧠 Overview
+---
 
-This project demonstrates how modern brands can present products in a fully interactive 3D space instead of static images.
+## 🧠 Overview
+
+This project demonstrates how modern brands can present products in a **fully interactive 3D space** instead of static images.
 
 Users can explore apparel models in a cinematic environment with dynamic lighting, smooth transitions, and real-time rendering.
 
-⸻
+---
 
-🎯 Features
+## 🎯 Features
 
 * 🧊 Real-time 3D rendering using Three.js
 * 👕 Interactive apparel/product visualization
@@ -25,27 +27,25 @@ Users can explore apparel models in a cinematic environment with dynamic lightin
 * 🎨 High-quality material rendering and shading
 * ⚡ Optimized WebGL performance
 
-⸻
+---
 
-🧱 Tech Stack
+## 🧱 Tech Stack
 
 * Three.js — 3D rendering engine
 * JavaScript (ES6+)
 * HTML5 / CSS3
 * WebGL (via Three.js)
 
-⸻
+---
 
-🎬 Demo
+## 🎬 Demo
 
-🎥 Project Walkthrough (LinkedIn Video)
-👉 https://www.linkedin.com/posts/muhammad-farhan-ba8bba229_threejs-reactthreefiber-webgl-ugcPost-7416662425657094144-GYL6
+🎥 **Project Walkthrough (LinkedIn Video)**
+👉 [Watch on LinkedIn](https://www.linkedin.com/posts/muhammad-farhan-ba8bba229_threejs-reactthreefiber-webgl-ugcPost-7416662425657094144-GYL6)
 
-⸻
+## 🧠 Highlights
 
-🧠 Highlights
-
-This project was showcased through a cinematic video demonstration, highlighting:
+This project was showcased through a **cinematic video demonstration**, highlighting:
 
 * Real-time 3D product rendering
 * Cinematic lighting and studio-style setup
@@ -53,25 +53,28 @@ This project was showcased through a cinematic video demonstration, highlighting
 * Apparel visualization inspired by modern brand experiences
 * Performance-optimized WebGL rendering
 
-⸻
+---
 
-📸 Preview
+## 📸 Preview
 
-⸻
+![3D Product Showcase](./preview.png)
 
-🚀 Project Goal
+---
 
-The goal of this project was to explore how WebGL and Three.js can be used to build immersive product experiences similar to high-end fashion and e-commerce brand visuals.
+## 🚀 Project Goal
 
-⸻
+The goal of this project was to explore how **WebGL and Three.js** can be used to build immersive product experiences similar to high-end fashion and e-commerce brand visuals.
 
-👤 Author
+---
+
+## 👤 Author
 
 Mohd Farhan
 Full Stack Engineer (MERN) | AI Agents & Creative Web Experiences
 
-⸻
+---
 
-💡 Note
+## 💡 Note
 
-This project was also shared as a video showcase on LinkedIn as part of my creative WebGL / Three.js portfolio work.
+This project was also shared as a **video showcase on LinkedIn** as part of my creative WebGL / Three.js portfolio work.
+
