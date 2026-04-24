@@ -1,39 +1,77 @@
+3D Product Showcase — Three.js Experience
+
 <img src="./preview.png" alt="Project Preview" width="800" />
 
+A high-quality 3D product visualization experience built with Three.js, showcasing animated apparel models in a cinematic environment.
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+This project focuses on real-time rendering, lighting, camera motion, and immersive product presentation, inspired by modern e-commerce brand experiences.
 
-## Getting Started
+⸻
 
-First, run the development server:
+🧠 Overview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This project demonstrates how modern brands can present products in a fully interactive 3D space instead of static images.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Users can explore apparel models in a cinematic environment with dynamic lighting, smooth transitions, and real-time rendering.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+⸻
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🎯 Features
 
-## Learn More
+* 🧊 Real-time 3D rendering using Three.js
+* 👕 Interactive apparel/product visualization
+* 🎥 Cinematic lighting setup (studio-style environment)
+* 🌀 Smooth camera motion and scene transitions
+* 🎨 High-quality material rendering and shading
+* ⚡ Optimized WebGL performance
 
-To learn more about Next.js, take a look at the following resources:
+⸻
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+🧱 Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* Three.js — 3D rendering engine
+* JavaScript (ES6+)
+* HTML5 / CSS3
+* WebGL (via Three.js)
 
-## Deploy on Vercel
+⸻
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+🎬 Demo
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+🎥 Project Walkthrough (LinkedIn Video)
+👉 https://www.linkedin.com/posts/muhammad-farhan-ba8bba229_threejs-reactthreefiber-webgl-ugcPost-7416662425657094144-GYL6
+
+⸻
+
+🧠 Highlights
+
+This project was showcased through a cinematic video demonstration, highlighting:
+
+* Real-time 3D product rendering
+* Cinematic lighting and studio-style setup
+* Smooth camera movement and transitions
+* Apparel visualization inspired by modern brand experiences
+* Performance-optimized WebGL rendering
+
+⸻
+
+📸 Preview
+
+⸻
+
+🚀 Project Goal
+
+The goal of this project was to explore how WebGL and Three.js can be used to build immersive product experiences similar to high-end fashion and e-commerce brand visuals.
+
+⸻
+
+👤 Author
+
+Mohd Farhan
+Full Stack Engineer (MERN) | AI Agents & Creative Web Experiences
+
+⸻
+
+💡 Note
+
+This project was also shared as a video showcase on LinkedIn as part of my creative WebGL / Three.js portfolio work.
